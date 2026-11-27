@@ -1,0 +1,25 @@
+name: 'capa_datos_produccion'
+version: '0.1.0'
+config-version: 2
+
+profile: 'capa_datos_produccion'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  capa_datos_produccion:
+    staging:
+      +materialized: table
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table
