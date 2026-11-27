@@ -1,0 +1,21 @@
+# Datos reales y secretos (nunca a git)
+datos/
+secretos/
+Secretos/
+*.sqlite3
+*.db
+.env
+.env.*
+!.env.example
+
+# Entorno Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Artefactos de dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+logs/

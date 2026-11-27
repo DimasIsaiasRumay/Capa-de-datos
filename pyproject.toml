@@ -1,0 +1,16 @@
+[project]
+name = "capa-datos-produccion"
+version = "0.1.0"
+description = "Capa analítica de datos de producción y RR.HH. (Fase 1)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dbt-core>=1.12,<2.0",
+    "dbt-postgres>=1.11,<2.0",
+    "gspread>=6.0",
+    "psycopg[binary]>=3.2",
+    "python-dotenv>=1.0",
+]
+
+[tool.uv]
+package = false
