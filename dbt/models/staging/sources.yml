@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: crudos
+    schema: crudos
+    tables:
+      - name: planilla_produccion_sintetica
+        description: "Datos sintéticos de la etapa 0 con la forma exacta de la hoja Base de datos."

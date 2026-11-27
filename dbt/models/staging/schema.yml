@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_planilla_produccion
+    description: "Limpieza básica de la planilla de producción (tipos, vacíos a NULL, año/mes derivados de fecha)."
+    columns:
+      - name: id_registro
+        tests:
+          - not_null
+      - name: fecha
+        tests:
+          - not_null
+      - name: operario
+        tests:
+          - not_null
