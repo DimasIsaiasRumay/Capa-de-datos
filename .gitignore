@@ -1,7 +1,7 @@
 # Datos reales y secretos (nunca a git)
 datos/
 secretos/
-Secretos/
+notebooks/
 *.sqlite3
 *.db
 .env
